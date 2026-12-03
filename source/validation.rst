@@ -2,23 +2,6 @@
 
 .. _target-link:
 
-.. raw:: html
-
-   <div class="no-click">
-
-.. image:: ../assets/kfre_logo.svg
-   :alt: KFRE Library Logo
-   :align: left
-   :width: 200px
-
-.. raw:: html
-
-   </div>
-
-.. raw:: html
-   
-   <div style="height: 106px;"></div>
-
 \
 
 An Independent Validation of the Kidney Failure Risk Equation (KFRE) on a Seoul University Hospital Population

@@ -5,24 +5,6 @@
 
 .. _target-link:
 
-.. raw:: html
-
-   <div class="no-click">
-
-.. image:: ../assets/kfre_logo.svg
-   :alt: KFRE Library Logo
-   :align: left
-   :width: 200px
-
-.. raw:: html
-
-   </div>
-
-.. raw:: html
-   
-   <div style="height: 106px;"></div>
-
-
 Welcome to the KFRE Python Library Documentation!
 =============================================================
 .. note::
