@@ -18,12 +18,25 @@
     background: #343131 !important;
 }
 
+.wy-side-nav-search {
+    padding: 1.5em 1em 1.2em;
+    text-align: center;
+}
+
+.wy-side-nav-search > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 0 1.2em;
+    padding: 0;
+}
+
 .wy-side-nav-search > a img.logo {
     display: block;
-    width: 200px;
+    width: 260px;
     max-width: 100%;
     height: auto;
-    margin: 0 auto 0.809em;
+    margin: 0 auto;
     padding: 0;
     background: transparent;
 }
