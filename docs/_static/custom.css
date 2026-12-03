@@ -13,14 +13,13 @@
     padding: 20px 0;
 }
 
-/* Sidebar logo: keep the theme's blue header; logo sits on a white panel */
+/* Sidebar logo: theme's blue header, transparent logo */
 .wy-side-nav-search > a img.logo {
     display: block;
     width: 200px;
     max-width: 100%;
     height: auto;
     margin: 0 auto 0.809em;
-    padding: 10px 14px;
-    background: #ffffff;
-    border-radius: 6px;
+    padding: 0;
+    background: transparent;
 }
