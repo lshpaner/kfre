@@ -13,7 +13,11 @@
     padding: 20px 0;
 }
 
-/* Sidebar logo: theme's blue header, transparent logo */
+/* Sidebar header matches the dark nav menu; logo stays transparent */
+.wy-side-nav-search {
+    background: #343131 !important;
+}
+
 .wy-side-nav-search > a img.logo {
     display: block;
     width: 200px;
